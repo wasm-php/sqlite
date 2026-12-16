@@ -1,0 +1,24 @@
+{
+  "name": "wasm-php/sqlite",
+  "description": "In-memory SQLite adapter powered by Wasm PHP",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "require": {
+    "php": ">=8.4",
+    "php-64bit": "*",
+    "wasm-php/wasm-php": "^0.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "SQLite\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/smoke.php"
+  },
+  "keywords": [
+    "sqlite",
+    "database",
+    "webassembly"
+  ]
+}
